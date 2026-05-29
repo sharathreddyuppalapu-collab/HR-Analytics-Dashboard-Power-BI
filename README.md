@@ -8,7 +8,7 @@ across departments.
 
 ## 📸 Dashboard Preview
 
-![HR Dashboard](HR_Dashbord_Power_BI_.jpg)
+![HR Dashboard](https://github.com/sharathreddyuppalapu-collab/HR-Analytics-Dashboard-Power-BI/blob/68ec8615a51d943746a3b245b4d98c7501c667d1/HR%20Dashbord%20Power%20BI%20.jpg)
 
 ---
 
