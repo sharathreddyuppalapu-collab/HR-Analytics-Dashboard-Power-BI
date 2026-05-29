@@ -74,17 +74,10 @@ planning, compensation benchmarking, and attrition analysis.
 
 ---
 
-## 🚀 How to Use
-
-1. Clone or download this repository
-2. Open the `.pbix` file in Power BI Desktop
-3. Refresh the data source if connected to a live dataset
-4. Use the **Department slicer** on the left panel to filter all visuals
-
 ---
 
 ## 👤 Author
 
 **Uppallapu Sharath Reddy**  
-Aspiring Data Analyst | Power BI | SQL | Python  
-[LinkedIn](#) | [GitHub](#) | [Portfolio](#)
+| Power BI | SQL | Python  
+
